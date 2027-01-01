@@ -15,7 +15,9 @@ const outsideTemp = null
 let userEmail;
 const anotherId = Symbol('123')
 const Id=Symbol('123')
-
+// - Symbols are unique.
+// - Two Symbols with identical descriptions are never equal.
+// - Symbols are primitive data types in JavaScript.
 console.log(Id === anotherId ) 
 
 const bigNumber = 3246635355656777n
@@ -57,10 +59,10 @@ console.log(typeof bigNumber);
 //  Stack ( use in Primitive type)(here we get copy of declared variable),  
 //  Heap (used in Non- primitive type) (here we get reference of original value)
 
-let myYoutubename = "selfishCreationdotcom"
+let myYoutubename = "selfishCreationdotcom" //myYoutubename store the string
 
-let anothername= myYoutubename
-anothername = "gkrealtedquestion"
+let anothername= myYoutubename // anothername gets copy of myYoutubename
+anothername = "gkrealtedquestion" // only anothername changes
 
 console. log(myYoutubename);
 console. log(anothername);
@@ -76,5 +78,6 @@ userTwo.email =" manish@google.com"
 
 console.log (userOne.email)
 console.log (userTwo.email)
-
-
+// - Primitive values → assignment copies the value.
+// - Objects and arrays → assignment copies the reference.
+// userOne and userTwo are two references to the same object, not two separate objects.

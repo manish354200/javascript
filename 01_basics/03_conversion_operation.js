@@ -15,10 +15,10 @@ let str2=" manish"
 let str3=str1 + str2
 console.log(str3);
 
-//console.log("1" + 2);
-//console.log(1 + "2");
-//console.log("1" + 2 + 2); // it's all derive from ECMA script guidelines
-//console.log(1 + 2 + "2");
+console.log("1" + 2);
+console.log(1 + "2");
+console.log("1" + 2 + 2); // it's all derive from ECMA script guidelines
+console.log(1 + 2 + "2");
 
 //console.log(3 + 4 * 5 % 3); // here please use parenthesis()....
 
